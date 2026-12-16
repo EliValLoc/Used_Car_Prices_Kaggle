@@ -31,8 +31,6 @@ Competition page: [Assignment 3 DSBA on Kaggle](https://www.kaggle.com/competiti
 └── requirements.txt
 ```
 
-Depending on the data licence and competition rules, the raw data may either be included in the repository or accessed directly through Kaggle.
-
 ## Data
 
 The training dataset contains the target variable `price`, while the test dataset contains the same vehicle features without the target variable.
@@ -170,7 +168,7 @@ pip install -r requirements.txt
 jupyter notebook notebook/CreateKaggleSubmission_DSBA_2024.ipynb
 ```
 
-4. Run the notebook step by step.
+4. Run the notebook step by step (note that the data set is not provided).
 
 ## Requirements
 
